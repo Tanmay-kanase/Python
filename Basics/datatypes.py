@@ -1,3 +1,7 @@
+import random 
+
+print(random.randrange(1,10))
+
 a = 1j
 b = 5
 c = 4.5
